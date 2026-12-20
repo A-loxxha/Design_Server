@@ -8,7 +8,7 @@ const app = express();
 app.use(
   cors({
     origin: [
-      "https://best-design-eve.netlify.app",
+      "https://best-design-vfx3.netlify.app/",
       "http://localhost:5173",
     ],
   })
